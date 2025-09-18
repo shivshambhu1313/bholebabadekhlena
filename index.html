@@ -1,66 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Call Now Service</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-            color: #333;
-        }
-        header {
-            background-color: #4CAF50;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-        .container {
-            padding: 20px;
-            text-align: center;
-        }
-        .call-now-btn {
-            background-color: #FF5722;
-            color: white;
-            font-size: 24px;
-            padding: 15px 30px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            text-decoration: none;
-        }
-        .call-now-btn:hover {
-            background-color: #FF3D00;
-        }
-        footer {
-            text-align: center;
-            background-color: #333;
-            color: white;
-            padding: 10px;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-    </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StayEasy Hotel — Get up to 50% Off</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0ea5a0;--dark:#0f172a;--muted:#6b7280}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+    body{background:linear-gradient(180deg,#f8fafc 0%, #ffffff 100%);color:var(--dark);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:36px auto;padding:0 20px}
+    header{display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .hero{margin-top:28px;background:#fff;border-radius:14px;padding:28px;display:grid;grid-template-columns:1fr 420px;gap:24px;box-shadow:0 6px 30px rgba(2,6,23,0.06)}
+    .promo{padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,#ecfeff,#f0f9ff);display:inline-block;font-weight:600;color:#064e3b}
+    .big{font-size:28px;margin:12px 0}
+    .small{color:var(--muted);margin-bottom:12px}
+    .features{display:flex;gap:12px;margin-top:12px}
+    .feature{background:#f8fafc;padding:10px;border-radius:8px;font-size:13px}
+    form{background:linear-gradient(180deg,#ffffff,#f8fafc);padding:18px;border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.6)}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input,select{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #e6eef0;font-size:14px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{background:var(--accent);color:#fff;padding:12px 14px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .call{background:#0b6bff;color:#fff;padding:12px 14px;border-radius:10px;border:0;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+    .rooms{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{background:#fff;padding:12px;border-radius:10px;border:1px solid #eef2f7}
+    footer{margin-top:22px;padding:18px 0;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px}
+
+    /* floating call button */
+    .floating-call{position:fixed;right:20px;bottom:20px;background:linear-gradient(180deg,#ff7a59,#ff4d6d);color:#fff;padding:14px 16px;border-radius:999px;box-shadow:0 8px 30px rgba(255,77,109,0.18);display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}
+    .row{grid-template-columns:1fr}
+    }
+  </style>
 </head>
 <body>
+  <div class="container">
     <header>
-        <h1>Welcome to Our Service</h1>
-        <p>Get in touch with us directly by calling now!</p>
+      <div class="brand">
+        <div class="logo">SE</div>
+        <div>
+          <h1>StayEasy Hotel</h1>
+          <p class="lead">Comfort, care & unbeatable savings</p>
+        </div>
+      </div>
+      <div>
+        <a class="call" href="tel:18557935622" aria-label="Call to book">📞 Call to Book — 1-855-793-5622</a>
+      </div>
     </header>
 
-    <div class="container">
-        <h2>Need Immediate Help?</h2>
-        <p>Our experts are just a call away.</p>
-        <!-- Replace with your actual phone number -->
-        <a href="tel:+18557935622" class="call-now-btn">Call Now: +1 (855) 793-5622</a>
-    </div>
+    <main class="hero" role="main">
+      <section>
+        <div class="promo">Limited time offer</div>
+        <h2 class="big">Get up to <span style="color:var(--accent)">50% OFF</span> your stay</h2>
+        <p class="small">Book directly with us for the best rates. Flexible cancellation; free Wi‑Fi; complimentary breakfast for select rooms.</p>
+
+        <div class="features" aria-hidden="true">
+          <div class="feature">Free cancellation</div>
+          <div class="feature">Breakfast included</div>
+          <div class="feature">Safe & clean</div>
+        </div>
+
+        <div class="rooms" style="margin-top:18px">
+          <article class="card">
+            <strong>Standard Room</strong>
+            <p style="color:var(--muted);margin:8px 0;font-size:14px">Queen bed • Up to 2 guests</p>
+            <p style="font-weight:700">From $69 / night</p>
+          </article>
+
+          <article class="card">
+            <strong>Deluxe Room</strong>
+            <p style="color:var(--muted);margin:8px 0;font-size:14px">King bed • City view</p>
+            <p style="font-weight:700">From $99 / night</p>
+          </article>
+
+          <article class="card">
+            <strong>Family Suite</strong>
+            <p style="color:var(--muted);margin:8px 0;font-size:14px">2 beds • Sleeps 4</p>
+            <p style="font-weight:700">From $149 / night</p>
+          </article>
+        </div>
+
+      </section>
+
+      <aside>
+        <form id="bookingForm" aria-label="Booking form">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <strong>Reserve Now</strong>
+            <small style="color:var(--muted)">Best price guaranteed</small>
+          </div>
+
+          <label for="name">Full name</label>
+          <input id="name" name="name" placeholder="Jane Doe" required />
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" placeholder="(123) 456-7890" required />
+
+          <div class="row">
+            <div>
+              <label for="checkin">Check-in</label>
+              <input id="checkin" name="checkin" type="date" required />
+            </div>
+            <div>
+              <label for="checkout">Check-out</label>
+              <input id="checkout" name="checkout" type="date" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+              </select>
+            </div>
+            <div>
+              <label for="room">Room type</label>
+              <select id="room" name="room">
+                <option>Standard</option>
+                <option>Deluxe</option>
+                <option>Family Suite</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cta">
+            <button type="submit" class="btn">Book & Save</button>
+            <a class="call" href="tel:18557935622">📞 Call 1-855-793-5622</a>
+          </div>
+
+          <p style="font-size:13px;color:var(--muted);margin-top:10px">By booking you agree to our <a href="#" style="color:var(--accent)">terms</a>.</p>
+        </form>
+
+      </aside>
+    </main>
 
     <footer>
-        <p>&copy; 2025 Call Now Service | All Rights Reserved</p>
+      <div>© <span id="year"></span> StayEasy Hotel</div>
+      <div style="text-align:right">
+        <div>Need assistance? <a href="tel:18557935622" style="color:var(--accent);text-decoration:none">Call 1-855-793-5622</a></div>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px">This is an independent booking page. We are not the official site of any specific hotel unless stated.</div>
+      </div>
     </footer>
+  </div>
+
+  <a class="floating-call" href="tel:18557935622" aria-label="Quick call to book">📞 Book Now — 1-855-793-5622</a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('bookingForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const phone = form.phone.value.trim();
+      const checkin = form.checkin.value;
+      const checkout = form.checkout.value;
+
+      if(!name || !phone || !checkin || !checkout){
+        alert('Please complete all required fields.');
+        return;
+      }
+      if(new Date(checkout) <= new Date(checkin)){
+        alert('Check-out must be after check-in.');
+        return;
+      }
+
+      // Simple confirmation modal substitute
+      const summary = `Thanks ${name}!\nWe received your booking request from ${checkin} to ${checkout}.\nOur booking team will call ${phone} to confirm and apply up to 50% off.`;
+      alert(summary);
+
+      // Here you would normally submit the form to a server (AJAX / fetch)
+      form.reset();
+    });
+  </script>
 </body>
 </html>
